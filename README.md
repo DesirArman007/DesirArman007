@@ -184,27 +184,21 @@ I enjoy building reliable systems from the ground up—whether that's scraping p
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DesirArman007&theme=tokyonight" width="32.5%" alt="Most Commit Language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DesirArman007&theme=tokyonight&utcOffset=5.5" width="32.5%" alt="Productive Time (IST)" />
 </p>
-
-<!-- 3. Commit Activity Area Chart (Matched to Tokyo Night #1a1b27) -->
+<!-- 3. Commit Activity Area Chart (Updated Cloudflare Workers URL) -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DesirArman007&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true&area_color=24283b&hide_border=true&radius=10&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DesirArman007&bg_color=161b22&border_color=30363d&color=8b949e&title_color=e6edf3&line=3fb950&point=38bdf8&area=true&area_color=1f6feb&hide_border=false&height=300&days=60&radius=12&custom_title=Commit%20Momentum%20(60%20Days)" width="100%" alt="Contribution Activity Graph" />
 </div>
+
 
 <br />
 
 <!-- 4. Minimal Streak Card -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=DesirArman007&background=1a1b27&border=24283b&stroke=292e42&ring=70a5fd&fire=bf91f3&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=70a5fd&sideLabels=a9b1d6&dates=565f89&border_radius=10&hide_border=false" width="58%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=DesirArman007&background=00000000&stroke=00000000&ring=70a5fd&fire=bf91f3&currStreakNum=ffffff&sideNums=c0caf5&currStreakLabel=70a5fd&sideLabels=9aa5ce&dates=565f89&hide_border=true" width="65%" alt="GitHub Streak" />
 </div>
 
-<!-- 5. Optional Collapsible Trophy Shelf (Keeps the profile clean) -->
-<details>
-  <summary><sub><b>View GitHub Trophies</b></sub></summary>
-  <br />
-  <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=DesirArman007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" width="95%" alt="GitHub Trophies" />
-  </div>
-</details>
+
+
 
 
 <!-- Footer -->
