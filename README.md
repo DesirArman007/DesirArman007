@@ -30,7 +30,6 @@ I enjoy building reliable systems from the ground up—whether that's scraping p
 - 🔭 **Building:** [WorkRaze](https://www.workraze.com) — 6,000+ live jobs linking straight to company career pages for direct apply
 - 🌱 **Learning:** Distributed systems & building a Redis server from scratch in Go
 - 🤝 **Open Source:** Contributing to [`oxynote/oxynote`](https://github.com/oxynote/oxynote)
-- 💬 **Ask me about:** Go, Node.js, Redis, Docker & shipping MVPs fast
 
 ---
 
